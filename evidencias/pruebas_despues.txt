@@ -1,0 +1,13 @@
+test_agregar (test_tareas.TestTareas.test_agregar) ... ok
+test_filtrar_por_prioridad (test_tareas.TestTareas.test_filtrar_por_prioridad) ... ok
+test_filtrar_prioridad_invalida (test_tareas.TestTareas.test_filtrar_prioridad_invalida) ... ok
+test_pendientes_conserva_api (test_tareas.TestTareas.test_pendientes_conserva_api) ... ok
+test_prioridad_invalida (test_tareas.TestTareas.test_prioridad_invalida) ... ok
+test_prioridad_por_defecto (test_tareas.TestTareas.test_prioridad_por_defecto) ... ok
+test_prioridades_validas (test_tareas.TestTareas.test_prioridades_validas) ... ok
+test_titulo_vacio (test_tareas.TestTareas.test_titulo_vacio) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
